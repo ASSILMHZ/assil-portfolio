@@ -26,7 +26,7 @@ const PROFILE = {
   behance: "behance.net/assilmehazzem",
   instagram: "@assil.arch",
   pdfFile: "Portfolio_Assil_Mehazzem.pdf",
-  portrait: "assets/img/98024e8b05.jpg",
+  portrait: "assets/img/126b56ee7a.jpg",
   education: [
     {
       period: "2025 — Présent",
