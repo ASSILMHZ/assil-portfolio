@@ -2023,3 +2023,9 @@ html, body { max-width: 100%; overflow-x: hidden; }
   button, a { touch-action: manipulation; }
 }
 .dock-btn { flex: 0 0 auto; white-space: nowrap; }
+@media (max-width: 680px) {
+  :has(> .tb-btn), :has(> * > .tb-btn) { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; }
+  :has(> * > .tb-btn) > * { flex: 0 0 auto; }
+  .tb-btn { flex: 0 0 auto; white-space: nowrap; }
+}
+.tb-indicator { white-space: nowrap; }
