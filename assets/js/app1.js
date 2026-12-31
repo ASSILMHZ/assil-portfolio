@@ -1,3 +1,7 @@
+window.mobileImg = (html) => window.matchMedia("(pointer: coarse)").matches
+  ? String(html).replace(/(?<!data-zoom-)src="assets\/img\/([0-9a-f]{10})\.jpg"/g, 'src="assets/img/m/$1.webp"')
+  : html;
+document.addEventListener("visibilitychange", () => { if (document.hidden) document.querySelectorAll("video").forEach((v) => v.pause()); });
 
 /* ============================================================================
    PORTFOLIO ASSIL MEHAZZEM — ÉDITION 2026–2027

@@ -2017,3 +2017,9 @@ html, body { max-width: 100%; overflow-x: hidden; }
   .studio-top-actions { top: auto; left: 8px; right: 8px; bottom: calc(76px + env(safe-area-inset-bottom)); justify-content: center; flex-wrap: wrap; }
   .studio-lines { display: none; }
 }
+@media (pointer: coarse) {
+  *, *::before, *::after { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+  .studio-pill:not(.studio-pill--primary), .studio-dock { background-color: rgba(17, 17, 15, 0.86); }
+  button, a { touch-action: manipulation; }
+}
+.dock-btn { flex: 0 0 auto; white-space: nowrap; }

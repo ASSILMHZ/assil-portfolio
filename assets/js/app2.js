@@ -87,7 +87,7 @@
     vid.poster = src.replace("videos/", "img/").replace(".mp4", ".jpg");
     vid.preload = "none";
     vid.playsInline = true;
-    vid.src = src;
+    vid.src = window.matchMedia("(pointer: coarse)").matches ? src.replace("videos/", "videos/m/") : src;
     vid.play().catch(() => {});
     if (cap) cap.textContent = caption || "";
     lb.classList.add("is-open");
@@ -261,11 +261,11 @@
       const rightPage = this.pages[this.currentIndex + 1];
 
       if (this.leftSlot) {
-        this.leftSlot.innerHTML = leftPage ? leftPage.html : "";
+        this.leftSlot.innerHTML = window.mobileImg(leftPage ? leftPage.html : "");
         this.bindPageInteractions(this.leftSlot);
       }
       if (!this.singleMode && this.rightSlot) {
-        this.rightSlot.innerHTML = rightPage ? rightPage.html : "";
+        this.rightSlot.innerHTML = window.mobileImg(rightPage ? rightPage.html : "");
         this.bindPageInteractions(this.rightSlot);
       }
 
