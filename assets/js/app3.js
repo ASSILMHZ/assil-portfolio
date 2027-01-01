@@ -233,19 +233,3 @@
 
   window.addEventListener("DOMContentLoaded", boot);
 })();
-
-
-  document.addEventListener("DOMContentLoaded", function () {
-    document.querySelectorAll('a[href="Portfolio_Assil_Mehazzem.pdf"]').forEach(function (a) {
-      a.addEventListener("click", function (e) {
-        if (window.location.protocol === "file:") {
-          e.preventDefault();
-          if (window.PortfolioNav && window.PortfolioNav.showToast) {
-            window.PortfolioNav.showToast("Export PDF A3 paysage — sélectionnez Enregistrer au format PDF");
-          }
-          setTimeout(function () { window.print(); }, 250);
-        }
-      });
-    });
-  });
-

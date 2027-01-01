@@ -16,7 +16,7 @@ const PROFILE = {
   title: "Architecture & Design",
   subtitle: "Architecture · Object Design · Product Design",
   edition: "Édition 2026–2027",
-  role: "Étudiant en Master 1 Architecture",
+  role: "Étudiant en Master 2 Architecture",
   university: "Université Constantine 3 Salah Boubnider",
   city: "Constantine & Mila, Algérie",
   address: "23 Sennaoua inf., Mila, Algérie",
@@ -30,7 +30,7 @@ const PROFILE = {
   education: [
     {
       period: "2025 — Présent",
-      degree: "Master 1 en Architecture",
+      degree: "Master en Architecture (M2)",
       school: "Université Constantine 3 Salah Boubnider"
     },
     {
@@ -244,7 +244,7 @@ function buildPages() {
       <div>
         <p class="eyebrow">Édition 2026–2027</p>
         <h2 class="ed-title-xl" style="margin-top:2cqh;">Assil<br/>Mehazzem</h2>
-        <p class="ed-sub" style="margin-top:2.4cqh;">Architecture &amp; Design &mdash; Master 1</p>
+        <p class="ed-sub" style="margin-top:2.4cqh;">Architecture &amp; Design &mdash; Master 2</p>
       </div>
       <div style="border-top:0.8px solid var(--rule-strong);padding-top:2.4cqh;max-width:78%;">
         <p class="ed-copy--lead">
